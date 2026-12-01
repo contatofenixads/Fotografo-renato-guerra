@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Renato Guerra Fotografia | Casamentos, Bodas e Celebrações Religiosas</title>
-  <meta name="description" content="Renato Guerra é fotógrafo profissional de casamentos, bodas, batizados e celebrações religiosas. Registros naturais e emocionais que guardam a história da sua família. Solicite orçamento.">
+  <title>Renato Guerra Fotografia | Comercial e Eventos</title>
+  <meta name="description" content="Renato Guerra Fotografia: imagens comerciais que valorizam marcas e produtos e fotografias de eventos que preservam histórias reais. Explore Comercial e Eventos.">
   <meta name="robots" content="index,follow">
   <meta name="theme-color" content="#0e0d0c">
   <link rel="canonical" href="https://renatoguerrafotografia.com.br/">
@@ -15,8 +15,8 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Renato Guerra Fotografia">
-  <meta property="og:title" content="Renato Guerra Fotografia | Casamentos, Bodas e Celebrações Religiosas">
-  <meta property="og:description" content="Registros naturais e emocionais que guardam a história da sua família. Fotografia profissional de casamentos, bodas, batizados e celebrações religiosas.">
+  <meta property="og:title" content="Renato Guerra Fotografia | Comercial e Eventos">
+  <meta property="og:description" content="Fotografia comercial que valoriza produtos e marcas, além de registros de eventos organizados em galerias por categoria.">
   <meta property="og:image" content="https://renatoguerrafotografia.com.br/img/renato-joalheiro-anel-hero.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -25,6 +25,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="img/renato-joalheiro-anel-hero.jpg" fetchpriority="high">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/portfolio.css">
 
   <script type="application/ld+json">
   {
@@ -53,8 +54,25 @@
     </button>
     <nav class="nav" id="nav-principal" aria-label="Navegação principal">
       <a href="index.html" aria-current="page">Início</a>
-      <a href="portfolio.html">Portfólio</a>
-      <a href="#servicos">Serviços</a>
+      <div class="nav-group">
+        <a href="comercial/index.html">Comercial</a>
+        <button class="nav-group__toggle" type="button" aria-label="Abrir categorias comerciais" aria-expanded="false">+</button>
+        <div class="nav-submenu" aria-label="Categorias comerciais">
+          <a href="comercial/estilo/">01 Still</a>
+          <a href="comercial/ambientadas/">02 Ambientadas</a>
+          <a href="comercial/humanizada/">03 Humanizada</a>
+          <a href="comercial/retrato-corporativo/">04 Retrato Corporativo</a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <a href="eventos/index.html">Eventos</a>
+        <button class="nav-group__toggle" type="button" aria-label="Abrir categorias de eventos" aria-expanded="false">+</button>
+        <div class="nav-submenu" aria-label="Categorias de eventos">
+          <a href="eventos/batizados/">Batizados</a>
+          <a href="eventos/casamentos/">Casamentos</a>
+          <a href="eventos/aniversarios/">Aniversários</a>
+        </div>
+      </div>
       <a href="#sobre">Sobre</a>
       <a href="#contato" class="nav-cta">Orçamento</a>
     </nav>
@@ -96,75 +114,87 @@
   </section>
 
   <!-- ESPECIALIDADES -->
-  <section id="servicos" aria-label="Especialidades">
+  <section id="servicos" aria-label="Segmentos fotográficos">
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">Especialidades</p>
-        <h2>Cada celebração, um olhar próprio</h2>
+        <h2>Dois olhares, histórias únicas</h2>
+        <p class="lead">Explore os trabalhos comerciais e os registros de eventos em galerias organizadas por categoria.</p>
       </div>
-      <div class="cats">
-        <a class="cat reveal" href="portfolio.html?cat=casamentos#galeria" aria-label="Ver galeria de casamentos">
-          <img src="img/casamento-mariana-09-t.jpg" alt="Noiva sorrindo com buquê de rosas brancas" loading="lazy" decoding="async" width="820" height="547">
-          <span class="cat-label"><h3>Casamentos</h3><span>Ver galeria</span></span>
+      <div class="segment-cards">
+        <a class="segment-card reveal" href="comercial/index.html">
+          <img src="img/comercial/ambientadas/006-Espirito-Santo_01-thumb.jpg" alt="Joias dispostas em uma composição natural com folhas e madeira" loading="lazy" decoding="async" width="820" height="547">
+          <span class="segment-card__body">
+            <span class="eyebrow">Marcas e produtos</span>
+            <h3>Fotografia Comercial</h3>
+            <span class="segment-card__description">Imagens que valorizam produtos, fortalecem marcas e comunicam profissionalismo por meio de cada detalhe.</span>
+            <span class="btn btn--ghost">Explorar Comercial</span>
+          </span>
         </a>
-        <a class="cat reveal" href="portfolio.html?cat=bodas#galeria" aria-label="Ver galeria de bodas">
-          <img src="img/bodas-06-t.jpg" alt="Família reunida ao redor do bolo em celebração de bodas" loading="lazy" decoding="async" width="820" height="547">
-          <span class="cat-label"><h3>Bodas</h3><span>Ver galeria</span></span>
-        </a>
-        <a class="cat reveal" href="portfolio.html?cat=batizados#galeria" aria-label="Ver galeria de batizados">
-          <img src="img/batismo-06-t.jpg" alt="Bênção do celebrante durante batizado" loading="lazy" decoding="async" width="820" height="547">
-          <span class="cat-label"><h3>Batizados</h3><span>Ver galeria</span></span>
-        </a>
-        <a class="cat reveal" href="portfolio.html?cat=religiosas#galeria" aria-label="Ver galeria de cerimônias religiosas">
-          <img src="img/religiosa-01-t.jpg" alt="Celebração religiosa na nave da igreja" loading="lazy" decoding="async" width="820" height="547">
-          <span class="cat-label"><h3>Cerimônias religiosas</h3><span>Ver galeria</span></span>
-        </a>
-        <a class="cat reveal" href="portfolio.html?cat=aniversarios#galeria" aria-label="Ver galeria de aniversários">
-          <img src="img/aniversario-jb-01-t.jpg" alt="Mesa do bolo decorada com tema circo em festa infantil" loading="lazy" decoding="async" width="820" height="547">
-          <span class="cat-label"><h3>Aniversários</h3><span>Ver galeria</span></span>
-        </a>
-        <a class="cat reveal" href="portfolio.html?cat=ensaios#galeria" aria-label="Ver galeria de ensaios">
-          <img src="img/ensaio-luana-01-t.jpg" alt="Retrato feminino com luz quente e vestido vermelho" loading="lazy" decoding="async" width="820" height="547">
-          <span class="cat-label"><h3>Ensaios</h3><span>Ver galeria</span></span>
-        </a>
-        <a class="cat reveal" href="portfolio.html?cat=comercial#galeria" aria-label="Ver galeria comercial e de produto">
-          <img src="img/produto-artisana-01-t.jpg" alt="Fotografia de produto — colar de joalheria" loading="lazy" decoding="async" width="820" height="547">
-          <span class="cat-label"><h3>Comercial e produto</h3><span>Ver galeria</span></span>
-        </a>
-        <a class="cat reveal" href="#contato" aria-label="Solicitar orçamento para seu evento">
-          <img src="img/casamento-taiene-09-t.jpg" alt="Noivos durante cerimônia de casamento" loading="lazy" decoding="async" width="820" height="547">
-          <span class="cat-label"><h3>Seu evento</h3><span>Orçamento</span></span>
+        <a class="segment-card reveal" href="eventos/index.html">
+          <img src="img/eventos/casamentos/035-_MG_6869-thumb.jpg" alt="Casal deixa a igreja entre convidados após a cerimônia" loading="lazy" decoding="async" width="820" height="547">
+          <span class="segment-card__body">
+            <span class="eyebrow">Celebrações e encontros</span>
+            <h3>Fotografia de Eventos</h3>
+            <span class="segment-card__description">Registros que preservam a emoção, os detalhes e a autenticidade dos momentos que merecem ser lembrados.</span>
+            <span class="btn btn--ghost">Explorar Eventos</span>
+          </span>
         </a>
       </div>
-      <p class="cats-hint" aria-hidden="true">Deslize para ver mais</p>
     </div>
   </section>
 
-  <!-- HISTÓRIAS -->
-  <section aria-label="Histórias recentes" style="background:var(--bg-2);border-block:1px solid var(--line)">
+  <section id="projetos-destaque" aria-label="Projetos em destaque" class="projects-section">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">Histórias</p>
-        <h2>Cada trabalho é uma história inteira</h2>
-        <p class="lead">Não são só fotos soltas: é a preparação, a cerimônia, a festa, os encontros. Veja duas histórias recentes registradas pelo Renato.</p>
+        <p class="eyebrow">Projetos em destaque</p>
+        <h2>Diferentes projetos. Um olhar para cada detalhe.</h2>
+        <p class="lead">Da identidade de uma marca à emoção de uma celebração, cada trabalho carrega sua própria essência. Conheça alguns dos projetos realizados por Renato Guerra e descubra como a fotografia pode valorizar produtos, transmitir emoções e eternizar momentos.</p>
       </div>
-      <div class="stories">
-        <a class="story reveal" href="portfolio.html#galeria">
-          <img src="img/casamento-mariana-04-t.jpg" alt="Saída da igreja em preto e branco — casamento de Mariana" loading="lazy" decoding="async" width="820" height="547">
-          <span class="story-body">
-            <span class="eyebrow">Casamento</span>
-            <h3>O casamento de Mariana</h3>
-            <p>A saída da igreja em preto e branco que virou marca do trabalho — e o riso que resume o dia inteiro.</p>
-          </span>
+      <div class="project-filters" role="group" aria-label="Filtrar projetos por segmento">
+        <button class="project-filter is-active" type="button" data-project-filter="todos" aria-pressed="true">Todos</button>
+        <button class="project-filter" type="button" data-project-filter="comercial" aria-pressed="false">Comercial</button>
+        <button class="project-filter" type="button" data-project-filter="eventos" aria-pressed="false">Eventos</button>
+      </div>
+      <p class="project-status" id="project-status" aria-live="polite" aria-atomic="true"></p>
+      <div class="project-grid" id="project-grid">
+        <a class="project-card" data-project-card data-segment="comercial" href="comercial/estilo/" aria-label="Ver projeto de fotografia Still: Forma, cor e identidade">
+          <span class="project-card__media"><img src="img/comercial/estilo/003-Amah_34-thumb.jpg" srcset="img/comercial/estilo/003-Amah_34-thumb.jpg 820w, img/comercial/estilo/003-Amah_34.jpg 2048w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 920px) calc((100vw - 48px) / 2), (max-width: 1180px) 33vw, 370px" alt="Frasco e embalagem de sérum facial Amah em fundo claro" loading="lazy" decoding="async" width="2048" height="2048"></span>
+          <span class="project-card__body"><span class="project-card__meta"><span>Comercial</span><span>01 Still</span></span><span class="project-card__title">Forma, cor e identidade</span><span class="project-card__description">Uma composição em fundo claro que valoriza a embalagem, as cores e os detalhes do produto.</span><span class="project-card__action">Ver projeto <span aria-hidden="true">↗</span></span></span>
         </a>
-        <a class="story reveal" href="portfolio.html#galeria">
-          <img src="img/casamento-taiene-01-t.jpg" alt="Cerimônia à luz da janela — casamento de Taiene" loading="lazy" decoding="async" width="820" height="547">
-          <span class="story-body">
-            <span class="eyebrow">Casamento</span>
-            <h3>O casamento de Taiene</h3>
-            <p>Cerimônia à luz da janela, votos e a recepção com a família reunida ao redor do bolo.</p>
-          </span>
+        <a class="project-card" data-project-card data-segment="eventos" href="eventos/casamentos/" aria-label="Ver projeto de casamento: À saída da igreja">
+          <span class="project-card__media"><img src="img/eventos/casamentos/035-_MG_6869-thumb.jpg" srcset="img/eventos/casamentos/035-_MG_6869-thumb.jpg 820w, img/eventos/casamentos/035-_MG_6869.jpg 2048w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 920px) calc((100vw - 48px) / 2), (max-width: 1180px) 33vw, 370px" alt="Casal deixa a igreja entre convidados após a cerimônia" loading="lazy" decoding="async" width="2048" height="1365"></span>
+          <span class="project-card__body"><span class="project-card__meta"><span>Eventos</span><span>Casamentos</span></span><span class="project-card__title">À saída da igreja</span><span class="project-card__description">A saída reúne o casal e os convidados em um momento espontâneo da celebração.</span><span class="project-card__action">Ver projeto <span aria-hidden="true">↗</span></span></span>
         </a>
+        <a class="project-card" data-project-card data-segment="comercial" href="comercial/ambientadas/" aria-label="Ver projeto de fotografia ambientada: Joias em contexto">
+          <span class="project-card__media"><img src="img/comercial/ambientadas/006-Espirito-Santo_01-thumb.jpg" srcset="img/comercial/ambientadas/006-Espirito-Santo_01-thumb.jpg 820w, img/comercial/ambientadas/006-Espirito-Santo_01.jpg 2048w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 920px) calc((100vw - 48px) / 2), (max-width: 1180px) 33vw, 370px" alt="Joias douradas dispostas sobre madeira, areia e folhas" loading="lazy" decoding="async" width="2048" height="1627"></span>
+          <span class="project-card__body"><span class="project-card__meta"><span>Comercial</span><span>02 Ambientadas</span></span><span class="project-card__title">Joias em contexto</span><span class="project-card__description">Uma ambientação natural combina joias, madeira, areia e folhagens na composição.</span><span class="project-card__action">Ver projeto <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <a class="project-card" data-project-card data-segment="eventos" href="eventos/batizados/" aria-label="Ver projeto de batizado: Uma cerimônia em família">
+          <span class="project-card__media"><img src="img/eventos/batizados/002-_MG_3707-thumb.jpg" srcset="img/eventos/batizados/002-_MG_3707-thumb.jpg 820w, img/eventos/batizados/002-_MG_3707.jpg 2000w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 920px) calc((100vw - 48px) / 2), (max-width: 1180px) 33vw, 370px" alt="Família reunida durante a cerimônia de batizado, com o bebê ao colo" loading="lazy" decoding="async" width="2000" height="1333"></span>
+          <span class="project-card__body"><span class="project-card__meta"><span>Eventos</span><span>Batizados</span></span><span class="project-card__title">Uma cerimônia em família</span><span class="project-card__description">Um registro reúne o ritual, o bebê e a presença da família em um mesmo instante.</span><span class="project-card__action">Ver projeto <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <a class="project-card" data-project-card data-segment="comercial" href="comercial/humanizada/" aria-label="Ver projeto de fotografia humanizada: Produto em mãos">
+          <span class="project-card__media"><img src="img/comercial/humanizada/013-Sess-o-do-Studio-113-4-thumb.jpg" srcset="img/comercial/humanizada/013-Sess-o-do-Studio-113-4-thumb.jpg 820w, img/comercial/humanizada/013-Sess-o-do-Studio-113-4.jpg 1365w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 920px) calc((100vw - 48px) / 2), (max-width: 1180px) 33vw, 370px" alt="Mãos apresentam produtos cosméticos Amah diante de fundo branco" loading="lazy" decoding="async" width="1365" height="2048"></span>
+          <span class="project-card__body"><span class="project-card__meta"><span>Comercial</span><span>03 Humanizada</span></span><span class="project-card__title">Produto em mãos</span><span class="project-card__description">Os produtos são apresentados pelas mãos, aproximando a imagem da experiência de uso.</span><span class="project-card__action">Ver projeto <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <a class="project-card" data-project-card data-segment="eventos" href="eventos/aniversarios/" aria-label="Ver projeto de aniversário: Um aniversário em destaque">
+          <span class="project-card__media"><img src="img/eventos/aniversarios/011-_MG_3883-thumb.jpg" srcset="img/eventos/aniversarios/011-_MG_3883-thumb.jpg 820w, img/eventos/aniversarios/011-_MG_3883.jpg 2048w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 920px) calc((100vw - 48px) / 2), (max-width: 1180px) 33vw, 370px" alt="Aniversariante diante de decoração com balões e bolo" loading="lazy" decoding="async" width="2048" height="1365"></span>
+          <span class="project-card__body"><span class="project-card__meta"><span>Eventos</span><span>Aniversários</span></span><span class="project-card__title">Uma celebração entre gerações</span><span class="project-card__description">A aniversariante e os detalhes da decoração compõem um retrato da celebração.</span><span class="project-card__action">Ver projeto <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <a class="project-card" data-project-card data-segment="comercial" href="comercial/retrato-corporativo/" aria-label="Ver projeto de retrato corporativo: Retrato com presença">
+          <span class="project-card__media"><img src="img/comercial/retrato-corporativo/001-ORGO_5860-thumb.jpg" srcset="img/comercial/retrato-corporativo/001-ORGO_5860-thumb.jpg 820w, img/comercial/retrato-corporativo/001-ORGO_5860.jpg 1365w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 920px) calc((100vw - 48px) / 2), (max-width: 1180px) 33vw, 370px" alt="Retrato de profissional em estúdio, com blazer claro e calça vermelha" loading="lazy" decoding="async" width="1365" height="2048"></span>
+          <span class="project-card__body"><span class="project-card__meta"><span>Comercial</span><span>04 Retrato Corporativo</span></span><span class="project-card__title">Retrato com presença</span><span class="project-card__description">Um retrato de estúdio com luz acolhedora que destaca expressão e personalidade.</span><span class="project-card__action">Ver projeto <span aria-hidden="true">↗</span></span></span>
+        </a>
+      </div>
+      <div class="project-more">
+        <button class="btn btn--ghost" id="projects-more" type="button" hidden>Ver mais projetos</button>
+      </div>
+      <div class="projects-cta">
+        <p class="eyebrow eyebrow--center">Vamos conversar</p>
+        <h3>Seu próximo projeto começa com um olhar diferente.</h3>
+        <p>Seja para valorizar sua marca ou registrar uma ocasião especial, vamos conversar sobre o que você deseja transmitir através da fotografia.</p>
+        <a class="btn btn--solid" data-wa data-wa-msg="Olá, Renato! Conheci seus projetos pelo site e gostaria de conversar sobre um trabalho de fotografia." href="https://wa.me/5519998801410">Vamos conversar</a>
       </div>
     </div>
   </section>

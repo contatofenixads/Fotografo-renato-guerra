@@ -57,6 +57,13 @@ var RGF_CONFIG = {
       }
     });
   }
+  $$(".nav-group__toggle").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var group = button.closest(".nav-group");
+      var expanded = group.classList.toggle("is-expanded");
+      button.setAttribute("aria-expanded", expanded ? "true" : "false");
+    });
+  });
 
   /* ---------- Reveal ---------- */
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -153,6 +160,55 @@ var RGF_CONFIG = {
   /* ---------- Ano do rodapé ---------- */
   var yr = $("#ano");
   if (yr) yr.textContent = new Date().getFullYear();
+
+  /* ---------- Projetos em destaque ---------- */
+  var projectGrid = $("#project-grid");
+  if (projectGrid) {
+    var projectCards = $$("[data-project-card]", projectGrid);
+    var projectFilters = $$("[data-project-filter]");
+    var projectMore = $("#projects-more");
+    var projectStatus = $("#project-status");
+    var projectFilter = "todos";
+    var projectLimit = 6;
+    function renderProjects() {
+      var matching = projectCards.filter(function (card) {
+        return projectFilter === "todos" || card.getAttribute("data-segment") === projectFilter;
+      });
+      var visible = matching.slice(0, projectLimit);
+      projectCards.forEach(function (card) {
+        var shouldShow = visible.indexOf(card) !== -1;
+        var wasHidden = card.hidden;
+        card.hidden = !shouldShow;
+        if (shouldShow && wasHidden) {
+          card.classList.add("is-entering");
+          window.requestAnimationFrame(function () { card.classList.remove("is-entering"); });
+        } else if (!shouldShow) {
+          card.classList.remove("is-entering");
+        }
+      });
+      if (projectMore) projectMore.hidden = visible.length >= matching.length;
+      if (projectStatus) projectStatus.textContent = "Exibindo " + visible.length + " de " + matching.length + " projetos.";
+    }
+    projectFilters.forEach(function (button) {
+      button.addEventListener("click", function () {
+        projectFilter = button.getAttribute("data-project-filter");
+        projectLimit = 6;
+        projectFilters.forEach(function (filterButton) {
+          var active = filterButton === button;
+          filterButton.classList.toggle("is-active", active);
+          filterButton.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        renderProjects();
+      });
+    });
+    if (projectMore) {
+      projectMore.addEventListener("click", function () {
+        projectLimit += 6;
+        renderProjects();
+      });
+    }
+    renderProjects();
+  }
 
   /* ---------- Portfólio: filtros + galeria + lightbox ---------- */
   var gal = $("#galeria");
